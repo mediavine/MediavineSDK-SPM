@@ -4,10 +4,10 @@ import PackageDescription
 // Rendered by the mvsdk-ios release pipeline (fastlane publish_spm) into the
 // MediavineSDK-SPM repository. Do not edit Package.swift there — change THIS
 // template (and the dependency lists below) in mvsdk-ios, and the next tagged
-// release deploys it. 2.2.0 and 045061edbeed90d9c04568c9bf2111aec7aaaac96479523e2d5485430af0d1a1 are stamped at publish time.
+// release deploys it. 2.2.1 and 5fc61bb698a6ad4c5e4281c7cf222bfc1c6b36b6704aa6149274fe37a1f1a487 are stamped at publish time.
 
-fileprivate let VERSION = "2.2.0"
-fileprivate let CHECKSUM = "045061edbeed90d9c04568c9bf2111aec7aaaac96479523e2d5485430af0d1a1"
+fileprivate let VERSION = "2.2.1"
+fileprivate let CHECKSUM = "5fc61bb698a6ad4c5e4281c7cf222bfc1c6b36b6704aa6149274fe37a1f1a487"
 
 let package = Package(
     name: "Mediavine",
